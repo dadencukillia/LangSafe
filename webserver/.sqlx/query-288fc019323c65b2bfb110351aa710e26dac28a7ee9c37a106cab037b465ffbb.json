@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "INSERT OR REPLACE INTO dictionary(word, source_url, context, translation, translated_lang, ai_explanation, phonetic, meanings) VALUES($1, $2, $3, $4, $5, $6, $7, $8);",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 8
+    },
+    "nullable": []
+  },
+  "hash": "288fc019323c65b2bfb110351aa710e26dac28a7ee9c37a106cab037b465ffbb"
+}

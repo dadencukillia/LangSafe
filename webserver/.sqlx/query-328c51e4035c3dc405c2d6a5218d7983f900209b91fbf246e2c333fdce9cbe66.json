@@ -1,0 +1,110 @@
+{
+  "db_name": "SQLite",
+  "query": "SELECT word, source_url, context, translation, translated_lang, ai_explanation, phonetic, meanings FROM dictionary;",
+  "describe": {
+    "columns": [
+      {
+        "name": "word",
+        "ordinal": 0,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "dictionary",
+            "name": "word"
+          }
+        }
+      },
+      {
+        "name": "source_url",
+        "ordinal": 1,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "dictionary",
+            "name": "source_url"
+          }
+        }
+      },
+      {
+        "name": "context",
+        "ordinal": 2,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "dictionary",
+            "name": "context"
+          }
+        }
+      },
+      {
+        "name": "translation",
+        "ordinal": 3,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "dictionary",
+            "name": "translation"
+          }
+        }
+      },
+      {
+        "name": "translated_lang",
+        "ordinal": 4,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "dictionary",
+            "name": "translated_lang"
+          }
+        }
+      },
+      {
+        "name": "ai_explanation",
+        "ordinal": 5,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "dictionary",
+            "name": "ai_explanation"
+          }
+        }
+      },
+      {
+        "name": "phonetic",
+        "ordinal": 6,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "dictionary",
+            "name": "phonetic"
+          }
+        }
+      },
+      {
+        "name": "meanings",
+        "ordinal": 7,
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "dictionary",
+            "name": "meanings"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Right": 0
+    },
+    "nullable": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ]
+  },
+  "hash": "328c51e4035c3dc405c2d6a5218d7983f900209b91fbf246e2c333fdce9cbe66"
+}

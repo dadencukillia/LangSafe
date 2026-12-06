@@ -1,0 +1,12 @@
+{
+  "db_name": "SQLite",
+  "query": "DELETE FROM dictionary WHERE word = $1;",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": []
+  },
+  "hash": "1466b90f9457c5ee0d0ceae5fc6b71333721e98236e2f9b398f6f7fa3e09e4ed"
+}

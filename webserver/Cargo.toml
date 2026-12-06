@@ -1,5 +1,5 @@
 [package]
-name = "webserver"
+name = "langsafe"
 version = "0.1.0"
 edition = "2024"
 
@@ -22,3 +22,10 @@ subtle = "2.6.1"
 gemini-rust = "3.0.0"
 reqwest = "0.13.5"
 translators = { version = "0.2.1", features = ["google", "tokio-async"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
