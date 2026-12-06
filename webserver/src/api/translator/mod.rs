@@ -1,5 +1,11 @@
-use axum::{Router, routing::post};
-use crate::{api::translator::controllers::get_translation, state::AppState};
+use axum::{
+    Router,
+    routing::post
+};
+use crate::{
+    api::translator::controllers::get_translation,
+    state::AppState
+};
 
 mod controllers;
 mod services;

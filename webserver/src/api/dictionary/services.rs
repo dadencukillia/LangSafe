@@ -1,6 +1,21 @@
 use sqlx::SqlitePool;
 use tracing::{error, instrument};
-use crate::{api::dictionary::{database_repo::{create_entry, delete_entry, read_entries}, dtos::Word, errors::{DictionaryError, Result}, models::DictionaryModel}, errors::AppError};
+use crate::{
+    api::dictionary::{
+        repo::{
+            create_entry,
+            delete_entry,
+            read_entries
+        },
+        dtos::Word,
+        errors::{
+            DictionaryError,
+            Result
+        },
+        models::DictionaryModel
+    },
+    errors::AppError
+};
 
 #[instrument(target = "dictionary", level = "debug")]
 pub async fn get_all_words(database: &SqlitePool) -> Result<Vec<Word>> {

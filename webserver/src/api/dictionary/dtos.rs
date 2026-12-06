@@ -1,5 +1,11 @@
-use serde::{Deserialize, Serialize};
-use crate::{api::dictionary::models::DictionaryModel, utils::opendictionary::WordMeaning};
+use serde::{
+    Deserialize,
+    Serialize
+};
+use crate::{
+    api::dictionary::models::DictionaryModel,
+    utils::opendictionary::WordMeaning
+};
 
 #[derive(Debug, Serialize, Deserialize, Clone)]
 pub struct Word {

@@ -1,6 +1,12 @@
 use axum::http::HeaderMap;
 use subtle::ConstantTimeEq;
-use crate::{errors::{AppError, Result}, state::AppState};
+use crate::{
+    errors::{
+        AppError,
+        Result
+    },
+    state::AppState
+};
 
 pub fn check_authorization(headers: &HeaderMap, state: &AppState) -> Result<()> {
     let Some(authorization_value) = headers.get("Authorization") else {

@@ -1,7 +1,21 @@
 use gemini_rust::prelude::*;
-use serde_json::json;
-use translators::{GoogleTranslator, Translator};
-use crate::{api::{dictionary, translator::{dtos::TranslationResponse, errors::{Result, TranslatorError}, repo::gemini_generate_explanation}}, utils::opendictionary::opendictionary_query};
+use translators::{
+    GoogleTranslator,
+    Translator
+};
+use crate::{
+    api::{
+        translator::{
+            dtos::TranslationResponse,
+            errors::{
+                Result,
+                TranslatorError
+            },
+            repo::gemini_generate_explanation
+        }
+    },
+    utils::opendictionary::opendictionary_query
+};
 use tracing::error;
 
 pub async fn generate_translation_summary(

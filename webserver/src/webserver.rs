@@ -1,7 +1,26 @@
 use std::time::Duration;
-use axum::{Router, extract::DefaultBodyLimit, http::{Method, StatusCode}, routing::get};
-use tower_http::{compression::CompressionLayer, timeout::TimeoutLayer, trace::TraceLayer};
-use crate::{api::{dictionary::dictionary_router, translator::translator_router}, errors::AppError, state::AppState};
+use axum::{
+    Router,
+    extract::DefaultBodyLimit,
+    http::{
+        Method,
+        StatusCode
+    },
+    routing::get
+};
+use tower_http::{
+    compression::CompressionLayer,
+    timeout::TimeoutLayer,
+    trace::TraceLayer
+};
+use crate::{
+    api::{
+        dictionary::dictionary_router,
+        translator::translator_router
+    },
+    errors::AppError,
+    state::AppState
+};
 
 pub async fn run_webserver(state: AppState) -> anyhow::Result<()> {
     let app = Router::new()

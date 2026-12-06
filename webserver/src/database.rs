@@ -1,4 +1,9 @@
-use sqlx::{migrate, SqlitePool, migrate::Migrator, sqlite::SqliteConnectOptions};
+use sqlx::{
+    migrate,
+    SqlitePool,
+    migrate::Migrator,
+    sqlite::SqliteConnectOptions
+};
 
 static MIGRATOR: Migrator = migrate!("./db/migrations");
 

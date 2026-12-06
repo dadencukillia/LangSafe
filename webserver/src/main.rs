@@ -3,7 +3,11 @@ use config::Config;
 use gemini_rust::Gemini;
 use translators::GoogleTranslator;
 use tracing_subscriber::prelude::*;
-use crate::{database::connect_database, state::AppState, webserver::run_webserver};
+use crate::{
+    database::connect_database,
+    state::AppState,
+    webserver::run_webserver
+};
 
 mod config;
 mod database;

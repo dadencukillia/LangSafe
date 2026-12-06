@@ -1,5 +1,32 @@
-use axum::{Json, body::Body, extract::State, http::{HeaderMap, Response, StatusCode}, response::IntoResponse};
-use crate::{api::dictionary::{dtos::Word, services::{get_all_words, insert_or_replace_word, remove_word}}, dto::OkJsonResponse, errors::AppError, extractors::{AppJson, AppPath}, state::AppState, validations::check_authorization};
+use axum::{
+    Json,
+    body::Body,
+    extract::State,
+    http::{
+        HeaderMap,
+        Response,
+        StatusCode
+    },
+    response::IntoResponse
+};
+use crate::{
+    api::dictionary::{
+        dtos::Word,
+        services::{
+            get_all_words,
+            insert_or_replace_word,
+            remove_word
+        }
+    },
+    dto::OkJsonResponse,
+    errors::AppError,
+    extractors::{
+        AppJson,
+        AppPath
+    },
+    state::AppState,
+    validations::check_authorization
+};
 
 pub async fn get_stored_word_controller(
     State(state): State<AppState>,

@@ -1,6 +1,24 @@
-use axum::{Json, body::Body, extract::State, http::{HeaderMap, Response}, response::IntoResponse};
+use axum::{
+    Json,
+    body::Body,
+    extract::State,
+    http::{
+        HeaderMap,
+        Response
+    },
+    response::IntoResponse
+};
 use reqwest::StatusCode;
-use crate::{api::translator::{dtos::TranslationRequest, services::generate_translation_summary}, dto::OkJsonResponse, extractors::AppJson, state::AppState, validations::check_authorization};
+use crate::{
+    api::translator::{
+        dtos::TranslationRequest,
+        services::generate_translation_summary
+    },
+    dto::OkJsonResponse,
+    extractors::AppJson,
+    state::AppState,
+    validations::check_authorization
+};
 
 pub async fn get_translation(
     State(state): State<AppState>,

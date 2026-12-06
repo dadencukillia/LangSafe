@@ -1,4 +1,16 @@
-use axum::{body::Body, extract::rejection::{JsonRejection, PathRejection}, http::{Method, Response, StatusCode}, response::IntoResponse};
+use axum::{
+    body::Body,
+    extract::rejection::{
+        JsonRejection,
+        PathRejection
+    },
+    http::{
+        Method,
+        Response,
+        StatusCode
+    },
+    response::IntoResponse
+};
 use thiserror::Error;
 use crate::dto::ErrorJsonResponse;
 

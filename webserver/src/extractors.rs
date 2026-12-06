@@ -1,5 +1,11 @@
-use axum::{Json, extract::Path};
-use axum_macros::{FromRequest, FromRequestParts};
+use axum::{
+    Json,
+    extract::Path
+};
+use axum_macros::{
+    FromRequest,
+    FromRequestParts
+};
 use crate::errors::AppError;
 
 #[derive(FromRequest)]

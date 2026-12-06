@@ -1,6 +1,16 @@
-use axum::{body::Body, http::StatusCode, response::{IntoResponse, Response}};
+use axum::{
+    body::Body,
+    http::StatusCode,
+    response::{
+        IntoResponse,
+        Response
+    }
+};
 use thiserror::Error;
-use crate::{dto::ErrorJsonResponse, errors::AppError};
+use crate::{
+    dto::ErrorJsonResponse,
+    errors::AppError
+};
 
 pub type Result<T> = std::result::Result<T, TranslatorError>;
 
