@@ -28,6 +28,8 @@
             docker
             docker-compose
             git
+            bun
+            typescript-language-server
           ];
 
           shellHook = ''

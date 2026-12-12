@@ -53,7 +53,7 @@ pub async fn generate_translation_summary(
         })?;
 
     let (phonetic, meanings) = dictionary_answer.map_or((None, vec![]), |a| {
-        (Some(a.phonetic), a.meanings)
+        (a.phonetic, a.meanings)
     });
 
     Ok(TranslationResponse{

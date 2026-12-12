@@ -7,7 +7,7 @@ use serde::{
 #[derive(Debug, Serialize, Deserialize, Clone)]
 pub struct WordResponse {
     pub word: String,
-    pub phonetic: String,
+    pub phonetic: Option<String>,
     pub meanings: Vec<WordMeaning>
 }
 
